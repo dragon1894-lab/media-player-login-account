@@ -4,7 +4,7 @@
 
 팀 프로젝트는 음원을 업로드·검색·재생하고 실시간 파형을 보여 주는 음원 플랫폼(SOUND KLOUD)과 2덱 DJ 믹싱 프로그램입니다 (C# WinForms, MySQL, NAudio). 이 저장소에는 그중 **제가 맡은 로그인·회원가입·계정 관리·화면 전환 부분만** 정리했습니다.
 
-**시연 영상:** (업로드 후 추가)
+**시연 영상:** https://youtu.be/ZUGbISKqVHE
 
 ![로그인 화면](docs/images/login.jpg)
 
